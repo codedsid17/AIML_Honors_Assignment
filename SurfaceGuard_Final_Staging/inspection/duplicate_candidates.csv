@@ -1,6 +1,0 @@
-image_a,image_b,hamming_bits,identical_pixels,class_a,class_b,same_class
-patches_101.jpg,patches_105.jpg,0,True,patches,patches,True
-pitted_surface_107.jpg,pitted_surface_194.jpg,4,False,pitted_surface,pitted_surface,True
-pitted_surface_107.jpg,pitted_surface_285.jpg,3,False,pitted_surface,pitted_surface,True
-pitted_surface_107.jpg,scratches_103.jpg,5,False,pitted_surface,scratches,False
-pitted_surface_194.jpg,pitted_surface_285.jpg,5,False,pitted_surface,pitted_surface,True
