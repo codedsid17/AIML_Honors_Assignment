@@ -1,0 +1,34 @@
+{
+    "squared_values": [
+        1,
+        4,
+        9,
+        16
+    ],
+    "class_counts": [
+        [
+            "crazing",
+            300
+        ],
+        [
+            "inclusion",
+            300
+        ],
+        [
+            "patches",
+            300
+        ],
+        [
+            "pitted_surface",
+            300
+        ],
+        [
+            "rolled_in_scale",
+            300
+        ],
+        [
+            "scratches",
+            300
+        ]
+    ]
+}

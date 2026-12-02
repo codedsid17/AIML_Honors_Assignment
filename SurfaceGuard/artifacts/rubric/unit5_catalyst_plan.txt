@@ -1,0 +1,21 @@
+== Parsed Logical Plan ==
+'Aggregate ['filename_class], ['filename_class, 'avg('n_boxes) AS mean_boxes#33]
++- LogicalRDD [image_filename#0, filename_class#1, split#2, n_boxes#3L, n_distinct_labels#4L], false
+
+== Analyzed Logical Plan ==
+filename_class: string, mean_boxes: double
+Aggregate [filename_class#1], [filename_class#1, avg(n_boxes#3L) AS mean_boxes#33]
++- LogicalRDD [image_filename#0, filename_class#1, split#2, n_boxes#3L, n_distinct_labels#4L], false
+
+== Optimized Logical Plan ==
+Aggregate [filename_class#1], [filename_class#1, avg(n_boxes#3L) AS mean_boxes#33]
++- Project [filename_class#1, n_boxes#3L]
+   +- LogicalRDD [image_filename#0, filename_class#1, split#2, n_boxes#3L, n_distinct_labels#4L], false
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[filename_class#1], functions=[avg(n_boxes#3L)], output=[filename_class#1, mean_boxes#33])
+   +- Exchange hashpartitioning(filename_class#1, 200), ENSURE_REQUIREMENTS, [plan_id=107]
+      +- HashAggregate(keys=[filename_class#1], functions=[partial_avg(n_boxes#3L)], output=[filename_class#1, sum#42, count#43L])
+         +- Project [filename_class#1, n_boxes#3L]
+            +- Scan ExistingRDD[image_filename#0,filename_class#1,split#2,n_boxes#3L,n_distinct_labels#4L]

@@ -1,0 +1,580 @@
+{
+  "dataset_root": "C:\\Users\\Siddhi krishnakumar\\Downloads\\NEU-DET",
+  "n_images": 1800,
+  "n_xml": 1800,
+  "other_file_types": {},
+  "counts_by_split_and_class": {
+    "none": {
+      "crazing": 300,
+      "inclusion": 300,
+      "patches": 300,
+      "pitted_surface": 300,
+      "rolled_in_scale": 300,
+      "scratches": 300
+    }
+  },
+  "image_status": {
+    "ok": 1800
+  },
+  "image_sizes": {
+    "(200, 200)": 1800
+  },
+  "color_modes": {
+    "RGB": 1800
+  },
+  "corrupt_images": [],
+  "xml_label_counts": {
+    "crazing": 689,
+    "patches": 881,
+    "inclusion": 1011,
+    "pitted_surface": 432,
+    "rolled_in_scale": 628,
+    "scratches": 548
+  },
+  "total_boxes": 4189,
+  "unparseable_xml": [],
+  "bad_boxes": [],
+  "label_or_size_mismatches": [
+    [
+      "IMAGES\\crazing_104.jpg",
+      [
+        "crazing"
+      ],
+      [
+        "crazing",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\crazing_105.jpg",
+      [
+        "crazing"
+      ],
+      [
+        "crazing",
+        "inclusion"
+      ]
+    ],
+    [
+      "IMAGES\\crazing_112.jpg",
+      [
+        "crazing"
+      ],
+      [
+        "crazing",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\crazing_152.jpg",
+      [
+        "crazing"
+      ],
+      [
+        "crazing",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\crazing_20.jpg",
+      [
+        "crazing"
+      ],
+      [
+        "crazing",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_155.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_167.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_168.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_171.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_172.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_174.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_175.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_176.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_179.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_184.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_187.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_188.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_190.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_195.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_198.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_199.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_201.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_202.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_206.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_210.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_211.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_227.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_230.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_245.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_249.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_259.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_260.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_265.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\patches_274.jpg",
+      [
+        "patches"
+      ],
+      [
+        "inclusion",
+        "patches"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_155.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_156.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_159.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_160.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_161.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_162.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_165.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_166.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_170.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_171.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_172.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_173.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_174.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_175.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_197.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "inclusion",
+        "pitted_surface"
+      ]
+    ],
+    [
+      "IMAGES\\pitted_surface_205.jpg",
+      [
+        "pitted_surface"
+      ],
+      [
+        "patches",
+        "pitted_surface"
+      ]
+    ]
+  ],
+  "images_without_xml": 0,
+  "xml_without_image": 0,
+  "environment": {
+    "python": "3.14.10",
+    "executable": "C:\\Users\\Siddhi krishnakumar\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "cpu_logical_cores": 16,
+    "ram_total_gb": 31.4,
+    "ram_available_gb": 17.3,
+    "cpu_physical_cores": 16,
+    "disk_free_gb": 182.4,
+    "nvidia_smi": "NVIDIA GeForce RTX 5070 Laptop GPU, 8151 MiB, 592.19",
+    "java": "not found (PySpark needs Java 17)",
+    "torch": {
+      "installed": false,
+      "note": "ModuleNotFoundError(\"No module named 'torch'\")"
+    },
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": null,
+      "patsy": null,
+      "statsmodels": null,
+      "scikit-learn": null,
+      "numba": null,
+      "matplotlib": "3.11.2",
+      "seaborn": null,
+      "h5py": null,
+      "pyspark": null,
+      "torch": null,
+      "torchvision": null,
+      "fastai": null,
+      "pillow": "13.0.0",
+      "psutil": "7.2.2",
+      "notebook": null,
+      "build": null,
+      "wheel": null,
+      "pytest": null
+    }
+  }
+}

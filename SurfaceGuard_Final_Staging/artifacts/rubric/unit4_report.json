@@ -1,0 +1,9 @@
+{
+    "structured_dtype": "[('image_id', '<i4'), ('n_boxes', '<i4'), ('n_labels', '<i4'), ('class_name', 'S32')]",
+    "records": 1800,
+    "parallel_kernel": "Numba njit parallel=True",
+    "memmap_file": "unit4_records.dat",
+    "hdf5_file": "unit4_dataset.h5",
+    "dashboard": "unit4_diagnostic_dashboard.png",
+    "mean_box_score": 1.4760358333587646
+}

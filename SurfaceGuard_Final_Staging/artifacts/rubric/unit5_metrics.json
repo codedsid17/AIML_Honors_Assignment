@@ -1,0 +1,28 @@
+{
+    "spark_dataframe_rows": 1800,
+    "spark_group_summary_rows": 18,
+    "rdd_squared_values": [
+        1,
+        4,
+        9,
+        16
+    ],
+    "rdd_class_count_groups": 6,
+    "catalyst_plan_saved": true,
+    "pytorch_training_samples": 1440,
+    "pytorch_testing_samples": 360,
+    "pytorch_test_accuracy": 0.3083333373069763,
+    "classes": [
+        "crazing",
+        "inclusion",
+        "patches",
+        "pitted_surface",
+        "rolled_in_scale",
+        "scratches"
+    ],
+    "features": [
+        "n_boxes",
+        "n_distinct_labels"
+    ],
+    "note": "Metadata-based neural-network demonstration; not the primary image classifier."
+}

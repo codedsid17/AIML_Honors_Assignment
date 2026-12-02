@@ -1,0 +1,10 @@
+{
+    "test_accuracy": 0.3277777777777778,
+    "training_samples": 1440,
+    "testing_samples": 360,
+    "pipeline": [
+        "StandardScaler",
+        "LogisticRegression"
+    ],
+    "note": "This is a metadata-based statistical demonstration, not the primary image classifier."
+}
