@@ -1,0 +1,9 @@
+{
+    "r_squared": 0.1485867263231273,
+    "adjusted_r_squared": 0.1404643774721135,
+    "durbin_watson": 1.7006899562413926,
+    "jarque_bera_statistic": 1014.9737367083952,
+    "jarque_bera_pvalue": 3.992578239311576e-221,
+    "residual_skew": 1.1632029675278162,
+    "residual_kurtosis": 5.849704999021805
+}
